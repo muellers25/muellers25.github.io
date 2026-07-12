@@ -33,10 +33,12 @@ nav li {
 nav a {
     color: white;
     text-decoration: none;
+    transition: background-color 0.3s ease;
 }
 
 nav a:hover {
     color: gold;
+    background-color: #666666;
 }
 
 section {
@@ -45,6 +47,11 @@ section {
     background-color: #505050;
     border: 1px solid #777777;
     box-shadow: 3px 3px 8px black;
+    transition: transform 0.3s ease;
+}
+
+section:hover {
+    transform: scale(1.02);
 }
 
 footer {
@@ -53,4 +60,34 @@ footer {
     background-color: #222222;
     color: white;
     padding: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+caption {
+    font-size: 1.25em;
+    font-weight: bold;
+    padding: 10px;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #444444;
+}
+
+.colored-column {
+    background-color: #606060;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
 }
