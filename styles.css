@@ -19,7 +19,9 @@ header {
 
 nav ul {
     display: flex;
+    flex-direction: row;
     justify-content: center;
+    gap: 30px;
     list-style-type: none;
     padding: 15px;
     margin: 0;
@@ -27,7 +29,7 @@ nav ul {
 }
 
 nav li {
-    margin: 0 15px;
+    margin: 0;
 }
 
 nav a {
@@ -41,8 +43,14 @@ nav a:hover {
     background-color: #666666;
 }
 
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
 section {
-    margin: 20px;
+    margin: 0 20px;
     padding: 20px;
     background-color: #505050;
     border: 1px solid #777777;
@@ -90,4 +98,91 @@ th {
 img {
     max-width: 100%;
     height: auto;
+}
+
+#contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#contact input,
+#contact textarea {
+    padding: 10px;
+    border: 2px solid #777777;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#contact input[type="text"],
+#contact input[type="email"],
+#contact textarea {
+    transition: border-color 0.3s ease;
+}
+
+#contact input[type="text"]:focus,
+#contact input[type="email"]:focus,
+#contact textarea:focus {
+    border-color: gold;
+    outline: none;
+}
+
+#contact input[type="submit"] {
+    background-color: #444444;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#contact input[type="submit"]:hover {
+    background-color: #666666;
+
+@media screen and (min-width: 320px) {
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    main {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    #contact form {
+        flex-direction: column;
+        gap: 8px;
+    }
+}
+
+@media screen and (min-width: 768px) {
+    nav ul {
+        flex-direction: row;
+        gap: 25px;
+    }
+
+    main {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    #contact form {
+        gap: 10px;
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    nav ul {
+        flex-direction: row;
+        gap: 40px;
+    }
+
+    main {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    #contact form {
+        gap: 12px;
+    }
 }
